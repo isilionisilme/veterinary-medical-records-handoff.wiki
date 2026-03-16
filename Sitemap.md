@@ -6,6 +6,7 @@
   - **01-product/**
     - [product-design-executive](product-design-executive)
     - [product-design](product-design)
+    - [post-mortem](post-mortem)
     - [user-guide](user-guide)
     - [staff-engineer-guide](staff-engineer-guide)
     - **specs/**

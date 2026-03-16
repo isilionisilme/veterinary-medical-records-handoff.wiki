@@ -1,6 +1,8 @@
 # Veterinary Medical Records Wiki
 This wiki contains curated project documentation for technical evaluation.
 
+![Veterinary Medical Records App — document review interface](assets/veterinary-medical-records.png)
+
 ## Evaluator Reading Path
 
 | Evaluation axis | Suggested path |
@@ -9,7 +11,7 @@ This wiki contains curated project documentation for technical evaluation.
 | **Key documentation** | [Product Design Executive Summary](product-design-executive) → [Product Design](product-design) → [Event Architecture](event-architecture) → [Extraction Quality](extraction-quality) |
 | **Architecture & design** | [Architecture](architecture) → [Technical Design](technical-design) → [ADRs](adr-index) |
 | **Iterative & incremental approach** | [Implementation Plan](implementation-plan) → [Implementation History](implementation-history) → [Quality Audit History](quality-audit-history) → [Future Improvements](future-improvements) |
-| **Post mortem** | [Post Mortem](quality-audit-history) |
+| **Post mortem** | [Post Mortem](post-mortem) |
 | **Additional reading** | [Staff Engineer Guide](staff-engineer-guide) — 15/30/45 min reading paths |
 
 ---
@@ -20,6 +22,7 @@ This wiki contains curated project documentation for technical evaluation.
 
 - [Product Design Executive Summary](product-design-executive) — one-page, business-focused overview for evaluators and stakeholders
 - [Product Design](product-design) — vision, strategy, human-in-the-loop philosophy, conceptual model
+- [Post Mortem](post-mortem) — placeholder for the final retrospective and lessons learned
 - [User Guide](user-guide) — what the app does and how to try it
 - [Staff Engineer Guide](staff-engineer-guide) — evaluator-oriented deep dive with 15/30/45 min reading paths
 - [Product Specifications](product-specs) — full product design, UX design, design system
